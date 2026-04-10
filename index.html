@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>-CZ- Never End</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入衬线字体（文艺感） -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 入场封面 -->
+<div class="entry-cover" id="entryCover">
+    <div class="entry-inner">
+        <div class="entry-line"></div>
+        <h1 class="entry-title">-CZ-</h1>
+        <p class="entry-sub">我总有新的力量来爱你</p>
+        <div class="entry-line"></div>
+        <button class="entry-btn" id="enterBtn">一起逃逸</button>
+        <p class="entry-note">· Never end ·</p>
+    </div>
+</div>
+
+
+<!-- 主应用 -->
+<main class="main-container" id="mainContainer">
+    <nav class="nav">
+        <div class="nav-inner">
+            <span class="nav-logo">Für immer</span>
+            <div class="nav-links">
+                <button class="nav-btn active" data-view="gallery">Gallery</button>
+                <button class="nav-btn" data-view="story">Story</button>
+                <button class="nav-btn" data-view="pending">Whispers</button>
+                <!-- 音乐播放器按钮 - 放在导航按钮后面 -->
+                <audio id="bgMusic" loop preload="auto">
+                    <source src="music/background.mp3" type="audio/mpeg">
+                </audio>
+                <div class="music-player" id="musicPlayer">
+                    <button class="music-btn" id="musicBtn">
+                        <span class="music-icon">♪</span>
+                        <span class="music-text">River Flows In You</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== 视图容器：Gallery ==================== -->
+    <div id="galleryView" class="view active">
+        <section class="hero">
+            <div class="hero-text">
+                <p class="hero-kicker">Def. / 让心脏保持另一频率跳动</p>
+                <h2 class="hero-title">成风 & 荒谬与风</h2>
+                <p class="hero-desc">
+                    * 一组长期生活测试中稳定运行的恋人实例.<br>
+                    属性：纯爱 / 角色：soulmate<br>
+                    状态：携手成长中<br>
+                    记录时间：2024.12.22<br>
+                    备注：Destiny<br>
+                </p>
+                <div class="hero-meta">✦ 不肯坠落的烟花 ✦</div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="section-header">
+                <span class="section-caption">Gallery</span>
+                <h3 class="section-title">仍觉 · 爱意缠绵</h3>
+                <div class="section-line"></div>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 第一行 -->
+                <div class="art-card text-card text-card-1">
+                    <div class="card-inner">
+                        <div class="text-content">
+                            <p class="quote-mini">“再靠近一点<br>永永远远在一起”</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="art-card photo-card" data-season="winter">
+                    <div class="card-inner">
+                        <div class="art-image">
+                            <img src="images/winter/cover.jpg" alt="Winter">
+                        </div>
+                        <div class="art-info">
+                            <p class="art-title">冬 · 时而悦</p>
+                            <span class="art-date">跟你心意相通</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="art-card photo-card" data-season="spring">
+                    <div class="card-inner">
+                        <div class="art-image">
+                            <img src="images/spring/cover.jpg" alt="Spring">
+                        </div>
+                        <div class="art-info">
+                            <p class="art-title">春 · 去春天过春天</p>
+                            <span class="art-date">拥抱的温度只有你清楚</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第二行 -->
+                <div class="art-card photo-card" data-season="summer">
+                    <div class="card-inner">
+                        <div class="art-image">
+                            <img src="images/summer/cover.jpg" alt="Summer">
+                        </div>
+                        <div class="art-info">
+                            <p class="art-title">夏 · 夏至已至</p>
+                            <span class="art-date">一起研读爱这本书</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-card photo-card" data-season="autumn">
+                    <div class="card-inner">
+                        <div class="art-image">
+                            <img src="images/autumn/cover.jpg" alt="Autumn">
+                        </div>
+                        <div class="art-info">
+                            <p class="art-title">秋 · 雨会停</p>
+                            <span class="art-date">只对你心动</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="art-card text-card text-card-2">
+                    <div class="card-inner">
+                        <div class="text-content">
+                            <p class="quote-mini">“荒谬仍旧存在<br>风让爱变轻盈”</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== 视图容器：Story ==================== -->
+    <div id="storyView" class="view">
+        <div class="story-container">
+            <div class="story-header">
+                <span class="story-label">✧ Story ✧</span>
+                <h2 class="story-main-title">成真</h2>
+                <div class="story-divider"></div>
+            </div>
+
+            <div class="story-chapter main-chapter">
+                <h3 class="chapter-title">／ About you ／</h3>
+                <div class="chapter-content">
+                    <p>服务器时间：21世纪20年代中期<br>
+                        版本号： V.2024.12,暖冬子版本。<br>
+                        地点：<23°24', 113°30'> 某海滨城市。<br>
+                        触发事件：两名年轻玩家在命运的设定中相遇。</p>
+                    <p>*</p>
+                    <p>两名玩家的初始位置分别刷新在地图对角线两端，却在勇敢的开拓中，抵达彼此内心的柔软坐标。</p>
+                    <p>他们顺利结为【伴侣】关系，探索人类名为【爱】的特殊情感模块。</p>
+                    <p>*</p>
+                    <p>根据个人等级评定和成长值最优化测算分析，系统设定的旅程难度并不简易。</p>
+                    <p>时空距离不匹配、身份设定的自我期待压力、言语表达技能错乱、部分外界场景局限，以及对这份关系限制边界的试探，都曾带给他们失落、误解和不安的损伤。</p>
+                    <p>幸运的是，他们同时具备被定义为【真诚】和【勇敢】的特质。</p>
+                    <p>在每一个关卡里，他们通过【沟通】和【学习】不断提高个人等级，并以包括但不限于【拥抱】、【亲吻】、【陪伴】、【安抚】、【亲昵】等行为，稳步提升【伴侣】关系的亲密值。</p>
+                    <p>*</p>
+                    <p>他们打卡过的地点逐渐丰富：从咖啡馆、游乐场、电影院、餐厅，到岛群、古城、湖畔、海岸……</p>
+                    <p>每一个地点都有独特的回忆存档。</p>
+                    <p>也时常会掉落一些高稀有度的场景碎片。</p>
+                    <p>旅途中，他们共同绑定了专属的跨身份互动角色，并结为【家人】关系。</p>
+                    <p>此角色在两位玩家的探索过程中，发挥重要指导作用。</p>
+                    <p>*</p>
+                    <p>通过特殊的现代编码通讯方式，来自不同副本的玩家逐步和他们建立远程好友关系。</p>
+                    <p>以发布动态、分享碎片、交互留言的方式，来自天南海北的玩家们构筑起一个独属的社区。</p>
+                    <p>在社区内，大家相互分享关于【爱】的认知进度和个人经验，也讨论各自冒险中的经历和见闻。</p>
+                    <p>*</p>
+                    <p>收藏夹里，越来越多高幸福指数的回忆占据空白区域。</p>
+                    <p>好友玩家常常将其标记为【喜欢】并大量留言祝福。</p>
+                    <p>计划地图、已收录技能和回忆存储容量，在他们的旅程中不断扩充。</p>
+                    <p>冒险仍在继续。</p>
+                    <p>关于【爱】这一模块的探索进度正在越来越清晰……</p>
+
+                    <p class="story-meta">—— 未完待续 ——</p>
+                </div>
+            </div>
+
+            <div class="story-chapter quote-chapter">
+                <h3 class="chapter-title">／ For you ／</h3>
+                <div class="chapter-content quote-letter">
+                    <p style="text-align: left;">To 成真：</p>
+                    <p>亲爱的朋友，你们好啊。</p>
+                    <p>如果见字如面，想对每次看到这里的你讲幸福美满，快乐常伴。</p>
+                    <p>常觉爱是一件珍贵的事情，爱自己、伴侣、家人、朋友、生活、小动物，以及远处的世界……</p>
+                    <p>而勇敢付出真心去爱的人，总带给这个不完美世界新的太阳。</p>
+                    <p>感谢相遇。在这个荒谬世界里，共同守护爱着的瞬息，吹拂微风和煦。</p>
+                    <p>祝一切顺利，健康自在。</p>
+                    <p class="letter-sign">—— 来自远处的朋友</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 视图容器：Whispers ==================== -->
+    <div id="pendingView" class="view">
+        <div class="pending-container">
+            <div class="pending-header-left">
+                <span class="pending-label">✧ Whispers ✧</span>
+                <h2 class="pending-title">Someone may call it love</h2>
+                <div class="pending-divider-left"></div>
+                <p class="pending-subtitle-left">surrender to a sweet escape ∞</p>
+            </div>
+
+            <div class="notes-board" id="notesBoard">
+                <!-- 便签由 JS 动态生成 -->
+            </div>
+
+            <div class="note-form-float" id="noteFormFloat">
+                <div class="note-form-toggle" id="noteFormToggle">
+                    <span class="toggle-text">BE BRAVE</span>
+                </div>
+                <div class="note-form-panel" id="noteFormPanel">
+                    <div class="form-header">
+                        <span>✧ 用爱写东西 ✧</span>
+                    </div>
+                    <div class="form-row">
+                        <div class="role-selector">
+                            <button type="button" class="role-btn active" data-role="lion">🦁 C</button>
+                            <button type="button" class="role-btn" data-role="cat">🐱 Z</button>
+                            <button type="button" class="role-btn" data-role="kitten">🐾 37</button>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <textarea id="noteInput" placeholder="在爱里 不必等" rows="3" maxlength="200"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <button id="addNoteBtn" class="add-note-btn">+ 贴贴💕 </button>
+                    </div>
+                    <div class="form-hint">
+                        <span>于是我期待你呼唤爱</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pending-decoration">
+                <span class="deco-dot">✦</span>
+                <span class="deco-dot">✧</span>
+                <span class="deco-dot">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部固定（所有视图共享） -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>©  ChengZhen · 保留一切版权及最终幸福解释权</p>
+            <p class="footer-small">-Let's lose ourselves in love again next summer.-</p>
+            <p class="footer-small">-I'm ready to fall in too deep.-</p>
+            <p class="footer-small">Created by @Nov</p>
+        </div>
+    </footer>
+</main>
+
+<div class="family-crest-wrapper">
+    <div class="family-crest">
+        <div class="speech-bubble">
+            <span>不管三七二十一 · 幸福降临成真咪 🦁🐱</span>
+        </div>
+        <img src="images/family-badge.png" alt="Family Crest">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
